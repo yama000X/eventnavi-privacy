@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>同人イベ - プライバシーポリシー</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            border-radius: 18px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+        }
+        .subtitle {
+            color: #86868b;
+            font-size: 14px;
+            margin-top: 4px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 16px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        .card h2 {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .card h3 {
+            font-size: 15px;
+            font-weight: 600;
+            margin-top: 16px;
+            margin-bottom: 8px;
+        }
+        .card p {
+            font-size: 14px;
+            color: #424245;
+            margin-bottom: 8px;
+        }
+        .card ul {
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+        .card li {
+            font-size: 14px;
+            color: #424245;
+            margin-bottom: 4px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 13px;
+        }
+        th, td {
+            border: 1px solid #e5e5e5;
+            padding: 8px 10px;
+            text-align: left;
+        }
+        th {
+            background: #f9f9fb;
+            font-weight: 600;
+            color: #1d1d1f;
+        }
+        td {
+            color: #424245;
+        }
+        .update-date {
+            font-size: 13px;
+            color: #86868b;
+            margin-top: 4px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 12px;
+            color: #86868b;
+        }
+        .footer a {
+            color: #6366f1;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="app-icon">📅</div>
+            <h1>プライバシーポリシー</h1>
+            <p class="subtitle">同人イベ（iOS アプリ）</p>
+            <p class="update-date">最終更新日: 2026年3月12日</p>
+        </div>
+
+        <div class="card">
+            <h2>はじめに</h2>
+            <p>本プライバシーポリシーは、iOSアプリ「同人イベ」（以下「本アプリ」）におけるユーザー情報の取り扱いについて説明するものです。本アプリの開発者（以下「当方」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。</p>
+        </div>
+
+        <div class="card">
+            <h2>収集する情報</h2>
+            <p><strong>本アプリは、個人情報を収集しません。</strong></p>
+            <p>本アプリは以下のデータを端末内にのみ保存し、外部サーバーへの送信は一切行いません。</p>
+            <table>
+                <tr>
+                    <th>データの種類</th>
+                    <th>目的</th>
+                    <th>保存場所</th>
+                </tr>
+                <tr>
+                    <td>お気に入りイベント</td>
+                    <td>お気に入り機能の提供</td>
+                    <td>端末内 (UserDefaults)</td>
+                </tr>
+                <tr>
+                    <td>参加ステータス</td>
+                    <td>参加予定の管理</td>
+                    <td>端末内 (UserDefaults)</td>
+                </tr>
+                <tr>
+                    <td>メモ</td>
+                    <td>イベントごとのメモ機能</td>
+                    <td>端末内 (UserDefaults)</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>端末機能へのアクセス</h2>
+            <p>本アプリは以下の端末機能にアクセスする場合があります。いずれもユーザーの許可を得た場合にのみ使用します。</p>
+
+            <h3>カレンダー</h3>
+            <p>イベント日程をiOSカレンダーに追加するために使用します。カレンダーデータの読み取りや外部送信は行いません。</p>
+
+            <h3>通知</h3>
+            <p>申込締切のリマインダーをローカル通知として送信するために使用します。通知はすべて端末内で処理され、プッシュ通知サーバーは使用しません。</p>
+        </div>
+
+        <div class="card">
+            <h2>ネットワーク通信</h2>
+            <p>本アプリは、イベント情報データ（JSON形式）をダウンロードするためにインターネット通信を行います。</p>
+            <ul>
+                <li>通信先は GitHub 上のデータファイルのみです</li>
+                <li>ユーザーを特定・追跡する情報（IPアドレス、端末識別子等）を当方が収集・記録することはありません</li>
+                <li>アクセス解析ツール・広告SDKは一切使用していません</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>第三者への提供</h2>
+            <p>本アプリはユーザーの情報を第三者に提供・共有・販売することはありません。</p>
+        </div>
+
+        <div class="card">
+            <h2>データの削除</h2>
+            <p>本アプリの全データはアプリを削除することで完全に消去されます。端末外にデータが残ることはありません。</p>
+        </div>
+
+        <div class="card">
+            <h2>子どものプライバシー</h2>
+            <p>本アプリは13歳未満の子どもから意図的に個人情報を収集することはありません。</p>
+        </div>
+
+        <div class="card">
+            <h2>プライバシーポリシーの変更</h2>
+            <p>本ポリシーを変更する場合は、本ページを更新することでお知らせします。重大な変更がある場合はアプリ内でも通知します。</p>
+        </div>
+
+        <div class="card">
+            <h2>お問い合わせ</h2>
+            <p>本ポリシーに関するご質問やお問い合わせは、以下のメールアドレスまでご連絡ください。</p>
+            <p><strong>メール:</strong> kasasansan.0304@gmail.com</p>
+        </div>
+
+        <div class="footer">
+            <p><a href="index.html">サポートページに戻る</a></p>
+            <p style="margin-top: 8px;">&copy; 2026 同人イベ</p>
+        </div>
+    </div>
+</body>
+</html>
